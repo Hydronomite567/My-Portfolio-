@@ -1,0 +1,135 @@
+.buttons-and-Animation {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 40px;
+    margin-top: 30px;
+    gap: 12.75px;
+}
+
+.button-HOVER {
+    background-color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 1px solid black;
+    height: 30px;
+    width: 100px;
+    border-radius: 5px;
+}
+
+.button-HOVER:hover {
+    background-color: rgb(141, 141, 141);
+    text-decoration: none;
+    border: 1px solid black;
+}
+
+.button-HOVER:active {
+    background-color: rgb(255, 255, 255);
+    text-decoration: none;
+    border: 1px solid rgb(0, 0, 0);
+}
+
+.Body {
+    display: flex;
+}
+
+.Text-Body,
+.Text-Body2,
+.Text-Body3 {
+    width: 400px;
+}
+
+.Main-Body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.DivB {
+    margin-top: 20px;
+}
+
+.Main-Body2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    padding-left: 40px;
+}
+
+.Image-Body2 {
+    display: flex;
+    justify-content: flex-start;
+    margin-right: 30px;
+}
+
+.Image-Body4{
+
+    display: flex;
+    justify-content:center
+
+}
+
+.DivC {
+    margin-top: 40px;
+}
+
+.Main-Body3 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    padding-right: 40px;
+}
+
+.Image-Body3 {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 0;
+}
+
+.Image-Body {
+    flex-shrink: 0;
+    border: 12.5px solid rgb(135, 135, 135);
+    border-radius: 12.5px;
+}
+
+.Bolded-Font {
+    font-family: "Agrave Pro", cursive;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    text-align: center;
+}
+
+.Info-Font {
+    font-family: "Agrave Pro", cursive;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.Info-div {
+    border: 3px solid black;
+    background-color: rgb(211, 211, 211);
+    border-radius: 12.5px;
+}
+
+.aniA {
+    margin-right: 700px;
+    height: 100px;
+    width: 100px;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    height: 300px;
+}
